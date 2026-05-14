@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HelionPath.csproj" />
+  <Project Path="../HelionPath.Tests/HelionPath.Tests.csproj" />
+</Solution>

@@ -1,0 +1,83 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+appsettings.*.local.json
+appsettings.Local.json
+appsettings.tmp.json
+**/appsettings.*.local.json
+**/appsettings.Local.json
+**/appsettings.tmp.json
+
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+out/
+artifacts/
+TestResults/
+**/TestResults/
+coverage/
+**/coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# .NET and Visual Studio user state
+.vs/
+**/.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.symbols.nupkg
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# Node / Vite frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+*.tsbuildinfo
+.vite/
+**/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs and runtime output
+logs/
+**/logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*.tmp
+*.temp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local tooling
+.tools/
